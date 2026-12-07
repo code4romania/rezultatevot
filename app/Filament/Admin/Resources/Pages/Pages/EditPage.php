@@ -4,8 +4,9 @@ declare(strict_types=1);
 
 namespace App\Filament\Admin\Resources\Pages\Pages;
 
-use App\Filament\Admin\Resources\Pages\PageResource;
 use Filament\Actions\DeleteAction;
+use App\Filament\Admin\Resources\Pages\PageResource;
+use Filament\Actions;
 use Filament\Resources\Pages\EditRecord;
 
 class EditPage extends EditRecord

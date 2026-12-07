@@ -4,8 +4,9 @@ declare(strict_types=1);
 
 namespace App\Filament\Admin\Resources\ElectionTypeResource\Pages;
 
-use App\Filament\Admin\Resources\ElectionTypeResource;
 use Filament\Actions\CreateAction;
+use App\Filament\Admin\Resources\ElectionTypeResource;
+use Filament\Actions;
 use Filament\Resources\Pages\ManageRecords;
 
 class ManageElectionTypes extends ManageRecords
