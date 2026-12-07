@@ -4,7 +4,9 @@ declare(strict_types=1);
 
 namespace App\Filament\Contributor\Pages\Auth;
 
-class Login extends \Filament\Auth\Pages\Login
+use Filament\Auth\Pages\Login as BaseLogin;
+
+class Login extends BaseLogin
 {
     public function mount(): void
     {

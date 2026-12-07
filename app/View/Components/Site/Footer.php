@@ -26,7 +26,7 @@ class Footer extends Component
     protected function getMenuItems(): Collection
     {
         return Cache::tags('menus')
-            ->rememberForever('footer-menu', fn () => Menu::location('footer')?->menuItems ?? collect());
+            ->rememberForever('footer-menu', fn () => Menu::location('footer')?->tree() ?? collect());
     }
 
     protected function getSocialItems(): Collection

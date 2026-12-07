@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-use Datlechin\FilamentMenuBuilder\Models\Menu;
-use Datlechin\FilamentMenuBuilder\Models\MenuItem;
-use Datlechin\FilamentMenuBuilder\Models\MenuLocation;
+use App\Models\Menu;
+use App\Models\MenuItem;
+use App\Models\MenuLocation;
 
 return [
     'models' => [
