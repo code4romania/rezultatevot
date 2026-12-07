@@ -34,7 +34,7 @@ return new class extends Migration
             $table->nullableMorphs('linkable');
             $table->string('title');
             $table->string('url')->nullable();
-            $table->string('target', 10)->default(null);
+            $table->string('target', 10)->default('_self');
             $table->integer('order')->default(0);
             $table->timestamps();
         });
