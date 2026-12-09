@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "52f562861ef14c605797d255048a6e7a",
+    "content-hash": "20f062682ac15de55b16d43725fa2c80",
     "packages": [
         {
             "name": "andreiio/blade-remix-icon",
